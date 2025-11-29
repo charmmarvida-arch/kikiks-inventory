@@ -21,6 +21,8 @@ import TransferLocation from './components/TransferLocation';
 import ResellerOrder from './components/ResellerOrder';
 import ResellerOrderList from './components/ResellerOrderList';
 import SettingsSku from './components/SettingsSku';
+import FTFManufacturing from './components/FTFManufacturing';
+import AdminKey from './components/AdminKey';
 
 // ... (Other imports and components)
 
@@ -35,12 +37,14 @@ function App() {
           {/* All other pages use the Layout which includes sidebar */}
           <Route path="/" element={<Layout />}>
             <Route index element={<Dashboard />} />
+            <Route path="dashboard/ftf-manufacturing" element={<FTFManufacturing />} />
             <Route path="dashboard/:location" element={<LocationDashboard />} />
             <Route path="stock-in" element={<StockIn />} />
             <Route path="transfer" element={<TransferLocation />} />
             <Route path="reseller-order" element={<ResellerOrder />} />
             <Route path="reseller-orders-list" element={<ResellerOrderList />} />
             <Route path="settings/sku-addition" element={<SettingsSku />} />
+            <Route path="settings/admin-key" element={<AdminKey />} />
           </Route>
         </Routes>
       </BrowserRouter>

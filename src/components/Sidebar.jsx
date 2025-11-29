@@ -41,8 +41,8 @@ const Sidebar = ({ isOpen, onClose }) => {
             <NavLink to="/" className="submenu-item" end onClick={onClose}>
               <span>Overview</span>
             </NavLink>
-            <NavLink to="/dashboard/roro" className="submenu-item" onClick={onClose}>
-              <span>Roro Commissary</span>
+            <NavLink to="/dashboard/ftf-manufacturing" className="submenu-item" onClick={onClose}>
+              <span>FTF Manufacturing</span>
             </NavLink>
             <NavLink to="/dashboard/sorsogon" className="submenu-item" onClick={onClose}>
               <span>SM Sorsogon</span>
@@ -113,7 +113,10 @@ const Sidebar = ({ isOpen, onClose }) => {
 
           <div className={`submenu ${isSettingsOpen ? 'open' : ''}`}>
             <NavLink to="/settings/sku-addition" className="submenu-item" onClick={onClose}>
-              <span>Add SKU Addition</span>
+              <span>SKU Addition</span>
+            </NavLink>
+            <NavLink to="/settings/admin-key" className="submenu-item" onClick={onClose}>
+              <span>Admin Key</span>
             </NavLink>
           </div>
         </div>

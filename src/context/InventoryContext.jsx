@@ -43,7 +43,7 @@ export const InventoryProvider = ({ children }) => {
     const [resellers, setResellers] = useState([]);
     const [resellerOrders, setResellerOrders] = useState([]);
     const [transferOrders, setTransferOrders] = useState([]);
-    const [kikiksLocations, setKikiksLocations] = useState(['Roro Commissary', 'SM Sorsogon', 'SM Legazpi', 'SM Daet', 'Legazpi Storage']);
+    const [kikiksLocations, setKikiksLocations] = useState(['FTF Manufacturing', 'SM Sorsogon', 'SM Legazpi', 'SM Daet', 'Legazpi Storage']);
     const [locationSRPs, setLocationSRPs] = useState({});
     const [loading, setLoading] = useState(true);
 
