@@ -1,0 +1,80 @@
+.settings-sku-container {
+    padding: 2rem;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    min-height: 100vh;
+}
+
+.page-header h2.page-title {
+    font-family: 'Inter', sans-serif;
+    font-size: 2.2rem;
+    color: #111827;
+    margin: 0;
+}
+
+.page-header p.page-subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    color: #6b7280;
+    margin-top: 0.25rem;
+    margin-bottom: 2rem;
+}
+
+.form-card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(8px);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+.form-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.three-cols {
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 0.5rem;
+}
+
+.premium-input {
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    padding: 0.6rem 0.75rem;
+    font-family: 'Inter', sans-serif;
+    background: #fff;
+    transition: border-color 0.2s ease;
+}
+
+.premium-input:focus {
+    outline: none;
+    border-color: #ea580c;
+    box-shadow: 0 0 0 2px rgba(234, 88, 12, 0.1);
+}
+
+.submit-btn {
+    background: #ea580c;
+    color: white;
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: #c2410c;
+}
+
+.location-checkbox:hover {
+    background-color: #fff7ed !important;
+    border-color: #fdba74 !important;
+}
